@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth" data-theme="carbon">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Devansh Kaila — Forward Deployed Engineer &amp; AI Systems Builder</title>
+    <meta
+      name="description"
+      content="Portfolio of Devansh Kaila — Forward Deployed Engineer Intern at Sagepilot AI, B.Tech CS &amp; AI student at Amrita Vishwa Vidyapeetham, IEEE ICSSAS 2026 published author, and publisher of 14K+ downloaded VS Code extensions."
+    />
+    <meta name="theme-color" content="#11100e" />
+    <meta property="og:title" content="Devansh Kaila — Forward Deployed Engineer &amp; AI Systems Builder" />
+    <meta
+      property="og:description"
+      content="Agentic AI systems, multi-modal RAG, high-throughput streaming pipelines, predictive-RL autoscaling, and IEEE-published computer vision research."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Devansh Kaila — Forward Deployed Engineer &amp; AI Systems Builder" />
+    <meta
+      name="twitter:description"
+      content="Grounded RAG pipelines, 14K+ downloaded Open VSX extensions, 10k events/sec streaming systems, predictive-RL K8s autoscaling, and IEEE ICSSAS 2026 research."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2311100e' stroke='%23f59e0b' stroke-opacity='0.65' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f1ea' font-family='system-ui,sans-serif' font-size='13' font-weight='700' letter-spacing='-0.5'%3EDK%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        var valid = { carbon: '#11100e', obsidian: '#09090b', paper: '#f6f3ed', blueprint: '#071324', phosphor: '#060a08' };
+        var id = 'carbon';
+        try {
+          var q = new URLSearchParams(window.location.search).get('theme');
+          if (q && valid[q.toLowerCase()]) id = q.toLowerCase();
+          else {
+            var s = localStorage.getItem('devansh-portfolio-theme-v2');
+            if (s && valid[s]) id = s;
+          }
+        } catch (e) {}
+        var root = document.documentElement;
+        root.dataset.theme = id;
+        root.style.colorScheme = id === 'paper' ? 'light' : 'dark';
+        if (id === 'paper') root.classList.remove('dark');
+        else root.classList.add('dark');
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute('content', valid[id]);
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Devansh Kaila",
+        "jobTitle": "Forward Deployed Engineer Intern",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Sagepilot AI",
+          "url": "https://www.sagepilot.ai"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Amrita Vishwa Vidyapeetham"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "email": [
+          "mailto:devanshkaila06@gmail.com",
+          "mailto:devanshkaila.2006@gmail.com"
+        ],
+        "sameAs": [
+          "https://github.com/devansh-kaila-006",
+          "https://www.linkedin.com/in/devansh-kaila/",
+          "https://open-vsx.org/extension/devansh-kaila-006/agentic-ide-assistant",
+          "https://open-vsx.org/extension/devansh-kaila-006/standup-autobot",
+          "https://ieeexplore.ieee.org/document/11559418/"
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
