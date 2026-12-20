@@ -1,5 +1,7 @@
 # Devansh Kaila — Portfolio
 
+**Live:** [devansh-kaila.vercel.app](https://devansh-kaila.vercel.app/)
+
 Multi-page personal engineering portfolio showcasing Forward Deployed Engineering work, agentic AI systems, streaming pipelines, reinforcement learning research, IEEE publication, and live Open VSX extensions.
 
 ## Highlights
