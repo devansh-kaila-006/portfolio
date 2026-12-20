@@ -646,17 +646,6 @@ export const SHIPPED_TOOLS: ShippedTool[] = [
     repoUrl: 'https://github.com/devansh-kaila-006/cartographer',
     stack: ['React 18', 'Vite 5', 'D3 / Viz', 'Gemini 2.5'],
   },
-  {
-    id: 'time-capsule',
-    title: 'AI Time Capsule',
-    badge: 'Interactive',
-    tagline: 'NEURØN 2030 Prediction App',
-    description:
-      'Lets students seal tech predictions and advice until 2030 with personalized server-side Gemini letters narrating their future vision.',
-    liveUrl: 'https://neuron-time-capsule.vercel.app/',
-    repoUrl: 'https://github.com/devansh-kaila-006/neuron-time-capsule',
-    stack: ['TypeScript', 'Vite', 'Express', 'Gemini API'],
-  },
 ];
 
 export const EXPERIENCE: ExperienceItem[] = [

@@ -88,7 +88,7 @@ export function HomePage({ openVsx }: HomePageProps) {
               to="/work"
               className="group inline-flex items-center gap-1.5 text-[13px] font-medium text-accent hover:text-accent-soft transition-colors self-start sm:self-auto"
             >
-              <span>All 8 systems &amp; 4 live tools</span>
+              <span>All 8 systems &amp; 3 live tools</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>

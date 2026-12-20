@@ -20,7 +20,7 @@ const USAGE_MAP = [
   },
   {
     domain: 'Product, Frontend & Infra',
-    systems: ['NEURØN AI Club', 'DataLens', 'Cartographer', 'AI Time Capsule', 'Open VSX Extensions'],
+    systems: ['NEURØN AI Club', 'DataLens', 'Cartographer', 'Open VSX Extensions'],
   },
 ];
 

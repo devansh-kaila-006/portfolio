@@ -158,7 +158,6 @@ export function TerminalModal({
           { kind: 'out', text: 'neuron-club       → https://www.neuron-ai.club/' },
           { kind: 'out', text: 'datalens          → https://data-lens-five.vercel.app/' },
           { kind: 'out', text: 'cartographer      → https://cartographer-viewer.vercel.app/' },
-          { kind: 'out', text: 'time-capsule      → https://neuron-time-capsule.vercel.app/' },
         ]);
         return;
       }
